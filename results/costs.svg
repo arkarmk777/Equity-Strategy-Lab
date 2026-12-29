@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="448" viewBox="0 0 960 448" role="img" aria-labelledby="title desc">
+<title id="title">Trading costs and annualized Sharpe, 2017–2024</title>
+<desc id="desc">Weekly breakout and equal weighting have the same estimated Sharpe at 21.2 basis points per dollar traded.</desc>
+<rect width="960" height="448" rx="16" fill="#f6f8fc"/>
+<g font-family="Arial, sans-serif" fill="#152945">
+<text x="30" y="43" font-size="26" font-weight="700">What does higher turnover cost?</text>
+<text x="30" y="74" font-size="17" fill="#475c76">Annualized Sharpe  ·  2017–2024  ·  Signal-close execution</text>
+<path d="M85 321.0H725" stroke="#d5dfea"/>
+<text x="65" y="326.0" font-size="16" fill="#475c76" text-anchor="end">1.0</text>
+<path d="M85 286.0H725" stroke="#d5dfea"/>
+<text x="65" y="291.0" font-size="16" fill="#475c76" text-anchor="end">1.1</text>
+<path d="M85 251.0H725" stroke="#d5dfea"/>
+<text x="65" y="256.0" font-size="16" fill="#475c76" text-anchor="end">1.2</text>
+<path d="M85 216.0H725" stroke="#d5dfea"/>
+<text x="65" y="221.0" font-size="16" fill="#475c76" text-anchor="end">1.3</text>
+<path d="M85 181.0H725" stroke="#d5dfea"/>
+<text x="65" y="186.0" font-size="16" fill="#475c76" text-anchor="end">1.4</text>
+<path d="M85 146.0H725" stroke="#d5dfea"/>
+<text x="65" y="151.0" font-size="16" fill="#475c76" text-anchor="end">1.5</text>
+<path d="M356.3 125V356" stroke="#627690" stroke-width="1.8" stroke-dasharray="5 5"/>
+<text x="356.3" y="113" font-weight="600" font-size="17" text-anchor="middle">21.2 bps crossover</text>
+<path d="M85 356H725" stroke="#879bb0"/>
+<text x="85.0" y="382" font-size="16" fill="#475c76" text-anchor="middle">0</text>
+<text x="213.0" y="382" font-size="16" fill="#475c76" text-anchor="middle">10</text>
+<text x="341.0" y="382" font-size="16" fill="#475c76" text-anchor="middle">20</text>
+<text x="405.0" y="382" font-size="16" fill="#475c76" text-anchor="middle">25</text>
+<text x="469.0" y="382" font-size="16" fill="#475c76" text-anchor="middle">30</text>
+<text x="597.0" y="382" font-size="16" fill="#475c76" text-anchor="middle">40</text>
+<text x="725.0" y="382" font-size="16" fill="#475c76" text-anchor="middle">50</text>
+<polyline points="85.0,138.5 213.0,176.3 405.0,233.3 725.0,328.5" stroke="#2354aa" stroke-width="4" fill="none"/>
+<circle cx="85.0" cy="138.5" r="6" stroke="white" stroke-width="2" fill="#2354aa"/>
+<circle cx="213.0" cy="176.3" r="6" stroke="white" stroke-width="2" fill="#2354aa"/>
+<circle cx="405.0" cy="233.3" r="6" stroke="white" stroke-width="2" fill="#2354aa"/>
+<circle cx="725.0" cy="328.5" r="6" stroke="white" stroke-width="2" fill="#2354aa"/>
+<text x="744" y="334.5" fill="#2354aa" font-weight="600" font-size="18">Weekly breakout  0.98</text>
+<polyline points="85.0,215.0 213.0,216.8 405.0,219.5 725.0,223.9" stroke="#08796c" stroke-width="4" fill="none"/>
+<circle cx="85.0" cy="215.0" r="6" stroke="white" stroke-width="2" fill="#08796c"/>
+<circle cx="213.0" cy="216.8" r="6" stroke="white" stroke-width="2" fill="#08796c"/>
+<circle cx="405.0" cy="219.5" r="6" stroke="white" stroke-width="2" fill="#08796c"/>
+<circle cx="725.0" cy="223.9" r="6" stroke="white" stroke-width="2" fill="#08796c"/>
+<text x="744" y="229.9" fill="#08796c" font-weight="600" font-size="18">Equal weight  1.28</text>
+<text x="405" y="422" font-size="18" text-anchor="middle">Cost per dollar traded (basis points)</text>
+</g></svg>

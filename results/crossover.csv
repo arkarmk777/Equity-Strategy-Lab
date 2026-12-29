@@ -1,0 +1,9 @@
+period,lag_sessions,turnover_model,equal_sharpe_bps
+research,0,target,21.19318438
+later,0,target,
+research,0,drift,22.16129972
+later,0,drift,
+research,1,target,20.4031268
+later,1,target,
+research,1,drift,21.30463225
+later,1,drift,

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="492" viewBox="0 0 960 492" role="img" aria-labelledby="title desc">
+<title id="title">Annualized Sharpe ratios after trading costs</title>
+<desc id="desc">Breakout leads these five selected portfolios in both periods. The revised inverse PC1 allocation was chosen after reviewing later results.</desc>
+<rect width="960" height="492" fill="#f7f9fc" rx="16"/>
+<g font-family="Arial, sans-serif" fill="#152945">
+<text x="30" y="44" font-size="25" font-weight="700">Selected portfolios · Net Sharpe</text>
+<rect x="565" y="30" width="16" height="16" fill="#2454a6" rx="3"/>
+<text x="589" y="44" font-size="17">2017–2024</text>
+<rect x="725" y="30" width="16" height="16" fill="#08796c" rx="3"/>
+<text x="749" y="44" font-size="17">2025–Nov 2026</text>
+<path d="M262 90V422" stroke="#d4deea"/>
+<text x="262" y="81" font-size="15" fill="#536680" text-anchor="middle">0.0</text>
+<path d="M407 90V422" stroke="#d4deea"/>
+<text x="407" y="81" font-size="15" fill="#536680" text-anchor="middle">0.5</text>
+<path d="M552 90V422" stroke="#d4deea"/>
+<text x="552" y="81" font-size="15" fill="#536680" text-anchor="middle">1.0</text>
+<path d="M697 90V422" stroke="#d4deea"/>
+<text x="697" y="81" font-size="15" fill="#536680" text-anchor="middle">1.5</text>
+<path d="M842 90V422" stroke="#d4deea"/>
+<text x="842" y="81" font-size="15" fill="#536680" text-anchor="middle">2.0</text>
+<text x="30" y="129" font-size="18" font-weight="600">Breakout + momentum</text>
+<rect x="262" y="103" width="409.90" height="17" rx="3" fill="#2454a6"/>
+<text x="681.90" y="118" font-size="16" font-weight="600" fill="#2454a6">1.41</text>
+<rect x="262" y="126" width="587.90" height="17" rx="3" fill="#08796c"/>
+<text x="859.90" y="141" font-size="16" font-weight="600" fill="#08796c">2.03</text>
+<text x="30" y="196" font-size="18" font-weight="600">Original PC1</text>
+<rect x="262" y="170" width="395.91" height="17" rx="3" fill="#2454a6"/>
+<text x="667.91" y="185" font-size="16" font-weight="600" fill="#2454a6">1.37</text>
+<rect x="262" y="193" width="192.58" height="17" rx="3" fill="#08796c"/>
+<text x="464.58" y="208" font-size="16" font-weight="600" fill="#08796c">0.66</text>
+<text x="30" y="263" font-size="18" font-weight="600">Inverse PC1</text>
+<rect x="262" y="237" width="320.65" height="17" rx="3" fill="#2454a6"/>
+<text x="592.65" y="252" font-size="16" font-weight="600" fill="#2454a6">1.11</text>
+<rect x="262" y="260" width="530.26" height="17" rx="3" fill="#08796c"/>
+<text x="802.26" y="275" font-size="16" font-weight="600" fill="#08796c">1.83</text>
+<text x="30" y="330" font-size="18" font-weight="600">Equal weight</text>
+<rect x="262" y="304" width="376.33" height="17" rx="3" fill="#2454a6"/>
+<text x="648.33" y="319" font-size="16" font-weight="600" fill="#2454a6">1.30</text>
+<rect x="262" y="327" width="407.51" height="17" rx="3" fill="#08796c"/>
+<text x="679.51" y="342" font-size="16" font-weight="600" fill="#08796c">1.41</text>
+<text x="30" y="397" font-size="18" font-weight="600">Risk-scaled SPY</text>
+<rect x="262" y="371" width="247.68" height="17" rx="3" fill="#2454a6"/>
+<text x="519.68" y="386" font-size="16" font-weight="600" fill="#2454a6">0.85</text>
+<rect x="262" y="394" width="207.33" height="17" rx="3" fill="#08796c"/>
+<text x="479.33" y="409" font-size="16" font-weight="600" fill="#08796c">0.71</text>
+<path d="M30 438H930" stroke="#ccd8e6"/>
+<text x="30" y="469" font-size="17" fill="#435875">Inverse PC1 was selected after reviewing the later period. All five portfolios use the same risk limits.</text>
+</g></svg>

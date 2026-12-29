@@ -1,0 +1,10 @@
+strategy,cutoff,settings,total,clusters,grid_clusters,deflated_sharpe
+"Breakout + momentum, weekly",0.95,6370,6395,23,7,0.9625359924
+"Inverse PC1 exposure, 252d",0.95,6370,6395,23,7,0.8182690233
+"PC1 long-only, 252d",0.95,6370,6395,23,7,0.9489633682
+"Breakout + momentum, weekly",0.9,6370,6395,15,3,0.949207781
+"Inverse PC1 exposure, 252d",0.9,6370,6395,15,3,0.7784896422
+"PC1 long-only, 252d",0.9,6370,6395,15,3,0.9321748272
+"Breakout + momentum, weekly",0.8,6370,6395,7,1,0.9714859065
+"Inverse PC1 exposure, 252d",0.8,6370,6395,7,1,0.8483256186
+"PC1 long-only, 252d",0.8,6370,6395,7,1,0.9604759331
